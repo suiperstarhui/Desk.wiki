@@ -11,7 +11,7 @@
 
 ##USER CASE
 
-[用例图](https://yunpan.cn/cvPA6Mhpp5B4S )（提取码：c18e）
+[用例图](https://github.com/suiperstarhui/Desk/blob/master/USER%20CASE.png)
 
 # Product backlog
 **客户端模块：**<br>
