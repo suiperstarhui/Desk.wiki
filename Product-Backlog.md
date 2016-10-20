@@ -1,14 +1,5 @@
 
 
-# Team
-邱瑶辉  ID:suiperstarhui
-
-蔡润新  ID:ninnonfaded
-
-陈培炜  ID:1085113833
-
-杨斯捷  ID:略
-
 ##USER CASE
 
 [用例图](https://github.com/suiperstarhui/Desk/blob/master/USER%20CASE.png)
