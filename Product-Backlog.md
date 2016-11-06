@@ -2,7 +2,11 @@
 
 ##USER CASE
 
-[用例图](https://github.com/suiperstarhui/Desk/blob/master/USER%20CASE.png)
+[用例图](http://pan.baidu.com/s/1cL0d9W)
+
+#Architecture
+
+[架构图](http://pan.baidu.com/s/1o7OjjtC)
 
 # Product backlog
 
