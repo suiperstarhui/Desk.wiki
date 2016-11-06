@@ -5,8 +5,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task2**：学生端上传文件给教师端<br>
 # **Assign the tasks to dev**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task1**：<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Developer:&nbsp;&nbsp;邱瑶辉<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Developer:&nbsp;&nbsp;蔡润新，陈培炜<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Time:&nbsp;3week<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task2**：<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Developer：蔡润新，陈培炜<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Developer：邱瑶辉<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Time:&nbsp;3week<br>
