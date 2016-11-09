@@ -2,7 +2,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;User Story:发送文件功能<br>
 # **Decompose each story into tasks**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task1**：搜集相关资料代码<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task2**：学生端上传文件给教师端<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task2**：教师端传送文件给学生端<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task2**：程序运行测试<br>
 # **Assign the tasks to dev**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Task1**：<br>
